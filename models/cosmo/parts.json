@@ -1,0 +1,142 @@
+{
+ "id": "cosmo",
+ "title": "Cosmo the rocket",
+ "units": "mm",
+ "up": "z",
+ "parts": [
+  {
+   "id": "head_shell",
+   "label": "Head shell",
+   "file": "../common/head_shell.stl",
+   "color": "#EDEBE6",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "head_base",
+   "label": "Head base (back)",
+   "file": "../common/head_base.stl",
+   "color": "#EDEBE6",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "button",
+   "label": "BOOT button",
+   "file": "../common/button.stl",
+   "color": "#EDEBE6",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "slider",
+   "label": "Power slider",
+   "file": "../common/slider.stl",
+   "color": "#EDEBE6",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "visor",
+   "label": "Visor",
+   "file": "visor.stl",
+   "color": "#151515",
+   "group": "Face"
+  },
+  {
+   "id": "antenna_band",
+   "label": "Antenna band",
+   "file": "antenna_band.stl",
+   "color": "#EDEBE6",
+   "group": "Head add-ons"
+  },
+  {
+   "id": "antenna_tip",
+   "label": "Antenna tip",
+   "file": "antenna_tip.stl",
+   "color": "#D9442E",
+   "group": "Head add-ons"
+  },
+  {
+   "id": "pod_left",
+   "label": "Comm pod (left)",
+   "file": "pod_left.stl",
+   "color": "#8A8F98",
+   "group": "Head add-ons"
+  },
+  {
+   "id": "pod_right",
+   "label": "Comm pod (right)",
+   "file": "pod_right.stl",
+   "color": "#8A8F98",
+   "group": "Head add-ons"
+  },
+  {
+   "id": "gasket_left",
+   "label": "Gasket (left)",
+   "file": "gasket_left.stl",
+   "color": "#8A8F98",
+   "group": "Head add-ons"
+  },
+  {
+   "id": "gasket_right",
+   "label": "Gasket (right)",
+   "file": "gasket_right.stl",
+   "color": "#8A8F98",
+   "group": "Head add-ons"
+  },
+  {
+   "id": "collar",
+   "label": "Collar",
+   "file": "collar.stl",
+   "color": "#8A8F98",
+   "group": "Stand"
+  },
+  {
+   "id": "body",
+   "label": "Body",
+   "file": "body.stl",
+   "color": "#EDEBE6",
+   "group": "Stand"
+  },
+  {
+   "id": "porthole_ring",
+   "label": "Porthole ring",
+   "file": "porthole_ring.stl",
+   "color": "#8A8F98",
+   "group": "Stand"
+  },
+  {
+   "id": "porthole_glass",
+   "label": "Porthole glass",
+   "file": "porthole_glass.stl",
+   "color": "#151515",
+   "group": "Stand"
+  },
+  {
+   "id": "fin_ring",
+   "label": "Fin ring",
+   "file": "fin_ring.stl",
+   "color": "#D9442E",
+   "group": "Stand"
+  },
+  {
+   "id": "launch_pad",
+   "label": "Launch pad",
+   "file": "launch_pad.stl",
+   "color": "#8A8F98",
+   "group": "Stand"
+  },
+  {
+   "id": "oled_glass",
+   "label": "Display glass",
+   "file": "../common/oled_glass.stl",
+   "color": "#050505",
+   "group": "Display",
+   "editable": false
+  },
+  {
+   "id": "screen_eyes",
+   "label": "On-screen eyes",
+   "file": "../common/screen_eyes.stl",
+   "color": "#9BE7FF",
+   "group": "Display"
+  }
+ ]
+}

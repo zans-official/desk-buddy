@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESP Buddy colour viewer</title>
+<meta name="description" content="Interactive 3D viewer for the ESP Buddy desk companion characters: pick a character, click a part, try filament colours.">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{
+"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+"three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<header class="top">
+  <h1>ESP Buddy</h1>
+  <nav id="tabs" role="tablist" aria-label="Designs"></nav>
+</header>
+<main class="layout">
+  <section class="stage" id="stage" aria-label="3D viewport">
+    <div id="loading" class="loading" role="status" aria-live="polite"><div class="bar"><div id="loadbar"></div></div><span id="loadtext">Loading...</span></div>
+    <div id="tip" class="tip" hidden></div>
+    <p class="hint">Drag to orbit, scroll to zoom, right-drag to pan. Click a part to select it.</p>
+  </section>
+  <aside class="panel" aria-label="Colour editor">
+    <section>
+      <h2>Parts</h2>
+      <div id="partlist"></div>
+    </section>
+    <section id="editor" aria-live="polite">
+      <h2>Colour</h2>
+      <p id="selname" class="selname">No part selected</p>
+      <div class="row">
+        <label for="picker">Colour picker</label>
+        <input type="color" id="picker" disabled>
+        <label for="hex">Hex</label>
+        <input type="text" id="hex" maxlength="7" size="8" placeholder="#RRGGBB" disabled>
+      </div>
+      <div id="palette" class="palette" role="group" aria-label="Filament palette"></div>
+      <div class="row wrap">
+        <button id="applyall" disabled>Apply to all parts with this colour</button>
+        <button id="resetpart" disabled>Reset part</button>
+        <button id="resetall">Reset design</button>
+      </div>
+    </section>
+    <section>
+      <h2>Filament list</h2>
+      <ul id="filaments" class="filaments"></ul>
+      <div class="row wrap">
+        <button id="download">Download JSON</button>
+        <button id="copy">Copy JSON</button>
+        <span id="status" role="status"></span>
+      </div>
+    </section>
+  </aside>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

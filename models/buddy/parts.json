@@ -1,0 +1,114 @@
+{
+ "id": "buddy",
+ "title": "Buddy",
+ "units": "mm",
+ "up": "z",
+ "parts": [
+  {
+   "id": "head_shell",
+   "label": "Head shell",
+   "file": "../common/head_shell.stl",
+   "color": "#EDEBE6",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "head_base",
+   "label": "Head base (back)",
+   "file": "../common/head_base.stl",
+   "color": "#EDEBE6",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "button",
+   "label": "BOOT button",
+   "file": "../common/button.stl",
+   "color": "#EDEBE6",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "slider",
+   "label": "Power slider",
+   "file": "../common/slider.stl",
+   "color": "#EDEBE6",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "visor",
+   "label": "Visor",
+   "file": "visor.stl",
+   "color": "#151515",
+   "group": "Face"
+  },
+  {
+   "id": "headband",
+   "label": "Headband",
+   "file": "headband.stl",
+   "color": "#2B2B2E",
+   "group": "Headphones"
+  },
+  {
+   "id": "ear_cup_left",
+   "label": "Ear cup (left)",
+   "file": "ear_cup_left.stl",
+   "color": "#F26B1D",
+   "group": "Headphones"
+  },
+  {
+   "id": "ear_cup_right",
+   "label": "Ear cup (right)",
+   "file": "ear_cup_right.stl",
+   "color": "#F26B1D",
+   "group": "Headphones"
+  },
+  {
+   "id": "cushion_left",
+   "label": "Cushion (left)",
+   "file": "cushion_left.stl",
+   "color": "#151515",
+   "group": "Headphones"
+  },
+  {
+   "id": "cushion_right",
+   "label": "Cushion (right)",
+   "file": "cushion_right.stl",
+   "color": "#151515",
+   "group": "Headphones"
+  },
+  {
+   "id": "collar",
+   "label": "Collar",
+   "file": "collar.stl",
+   "color": "#F26B1D",
+   "group": "Stand"
+  },
+  {
+   "id": "body",
+   "label": "Body",
+   "file": "body.stl",
+   "color": "#EDEBE6",
+   "group": "Stand"
+  },
+  {
+   "id": "foot",
+   "label": "Foot",
+   "file": "foot.stl",
+   "color": "#2B2B2E",
+   "group": "Stand"
+  },
+  {
+   "id": "oled_glass",
+   "label": "Display glass",
+   "file": "../common/oled_glass.stl",
+   "color": "#050505",
+   "group": "Display",
+   "editable": false
+  },
+  {
+   "id": "screen_eyes",
+   "label": "On-screen eyes",
+   "file": "../common/screen_eyes.stl",
+   "color": "#E9F7FF",
+   "group": "Display"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "id": "bao",
+ "title": "Bao the panda",
+ "units": "mm",
+ "up": "z",
+ "parts": [
+  {
+   "id": "head_shell",
+   "label": "Head shell",
+   "file": "../common/head_shell.stl",
+   "color": "#F4F2EE",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "head_base",
+   "label": "Head base (back)",
+   "file": "../common/head_base.stl",
+   "color": "#F4F2EE",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "button",
+   "label": "BOOT button",
+   "file": "../common/button.stl",
+   "color": "#F4F2EE",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "slider",
+   "label": "Power slider",
+   "file": "../common/slider.stl",
+   "color": "#F4F2EE",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "ear_band",
+   "label": "Ear band",
+   "file": "ear_band.stl",
+   "color": "#151515",
+   "group": "Head add-ons"
+  },
+  {
+   "id": "clip_left",
+   "label": "Side clip (left)",
+   "file": "clip_left.stl",
+   "color": "#151515",
+   "group": "Head add-ons"
+  },
+  {
+   "id": "clip_right",
+   "label": "Side clip (right)",
+   "file": "clip_right.stl",
+   "color": "#151515",
+   "group": "Head add-ons"
+  },
+  {
+   "id": "visor",
+   "label": "Eye patches (visor)",
+   "file": "visor.stl",
+   "color": "#151515",
+   "group": "Face"
+  },
+  {
+   "id": "nose",
+   "label": "Nose and mouth",
+   "file": "nose.stl",
+   "color": "#151515",
+   "group": "Face"
+  },
+  {
+   "id": "body",
+   "label": "Body",
+   "file": "body.stl",
+   "color": "#F4F2EE",
+   "group": "Stand"
+  },
+  {
+   "id": "collar",
+   "label": "Collar",
+   "file": "collar.stl",
+   "color": "#151515",
+   "group": "Stand"
+  },
+  {
+   "id": "arm_left",
+   "label": "Arm (left)",
+   "file": "arm_left.stl",
+   "color": "#151515",
+   "group": "Stand"
+  },
+  {
+   "id": "arm_right",
+   "label": "Arm (right)",
+   "file": "arm_right.stl",
+   "color": "#151515",
+   "group": "Stand"
+  },
+  {
+   "id": "foot",
+   "label": "Foot",
+   "file": "foot.stl",
+   "color": "#151515",
+   "group": "Stand"
+  },
+  {
+   "id": "bamboo",
+   "label": "Bamboo",
+   "file": "bamboo.stl",
+   "color": "#151515",
+   "group": "Stand"
+  },
+  {
+   "id": "oled_glass",
+   "label": "Display glass",
+   "file": "../common/oled_glass.stl",
+   "color": "#050505",
+   "group": "Display",
+   "editable": false
+  },
+  {
+   "id": "screen_eyes",
+   "label": "On-screen eyes",
+   "file": "../common/screen_eyes.stl",
+   "color": "#E9F7FF",
+   "group": "Display"
+  }
+ ]
+}

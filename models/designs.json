@@ -1,0 +1,24 @@
+{
+ "designs": [
+  {
+   "id": "buddy",
+   "title": "Buddy",
+   "subtitle": "The original headphone robot"
+  },
+  {
+   "id": "mochi",
+   "title": "Mochi the cat",
+   "subtitle": "Ginger cat with a bell on its collar"
+  },
+  {
+   "id": "cosmo",
+   "title": "Cosmo the rocket",
+   "subtitle": "Astronaut riding a finned rocket"
+  },
+  {
+   "id": "bao",
+   "title": "Bao the panda",
+   "subtitle": "Black-and-white panda with a bamboo shoot"
+  }
+ ]
+}

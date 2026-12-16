@@ -1,0 +1,142 @@
+{
+ "id": "mochi",
+ "title": "Mochi the cat",
+ "units": "mm",
+ "up": "z",
+ "parts": [
+  {
+   "id": "head_shell",
+   "label": "Head shell",
+   "file": "../common/head_shell.stl",
+   "color": "#E8913A",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "head_base",
+   "label": "Head base (back)",
+   "file": "../common/head_base.stl",
+   "color": "#E8913A",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "button",
+   "label": "BOOT button",
+   "file": "../common/button.stl",
+   "color": "#E8913A",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "slider",
+   "label": "Power slider",
+   "file": "../common/slider.stl",
+   "color": "#E8913A",
+   "group": "Head (shared)"
+  },
+  {
+   "id": "ear_band",
+   "label": "Ear band (with ears)",
+   "file": "ear_band.stl",
+   "color": "#E8913A",
+   "group": "Head add-ons"
+  },
+  {
+   "id": "clip_left",
+   "label": "Side pod (left)",
+   "file": "clip_left.stl",
+   "color": "#E8913A",
+   "group": "Head add-ons"
+  },
+  {
+   "id": "clip_right",
+   "label": "Side pod (right)",
+   "file": "clip_right.stl",
+   "color": "#E8913A",
+   "group": "Head add-ons"
+  },
+  {
+   "id": "visor",
+   "label": "Visor",
+   "file": "visor.stl",
+   "color": "#151515",
+   "group": "Face"
+  },
+  {
+   "id": "muzzle",
+   "label": "Muzzle",
+   "file": "muzzle.stl",
+   "color": "#F4F2EE",
+   "group": "Face"
+  },
+  {
+   "id": "nose",
+   "label": "Nose",
+   "file": "nose.stl",
+   "color": "#E8913A",
+   "group": "Face"
+  },
+  {
+   "id": "collar",
+   "label": "Collar",
+   "file": "collar.stl",
+   "color": "#151515",
+   "group": "Stand"
+  },
+  {
+   "id": "bell",
+   "label": "Bell",
+   "file": "bell.stl",
+   "color": "#F4F2EE",
+   "group": "Stand"
+  },
+  {
+   "id": "body",
+   "label": "Body",
+   "file": "body.stl",
+   "color": "#E8913A",
+   "group": "Stand"
+  },
+  {
+   "id": "hand_left",
+   "label": "Hand (left)",
+   "file": "hand_left.stl",
+   "color": "#F4F2EE",
+   "group": "Stand"
+  },
+  {
+   "id": "hand_right",
+   "label": "Hand (right)",
+   "file": "hand_right.stl",
+   "color": "#F4F2EE",
+   "group": "Stand"
+  },
+  {
+   "id": "foot",
+   "label": "Foot (with paws)",
+   "file": "foot.stl",
+   "color": "#F4F2EE",
+   "group": "Stand"
+  },
+  {
+   "id": "tail",
+   "label": "Tail",
+   "file": "tail.stl",
+   "color": "#E8913A",
+   "group": "Stand"
+  },
+  {
+   "id": "oled_glass",
+   "label": "Display glass",
+   "file": "../common/oled_glass.stl",
+   "color": "#050505",
+   "group": "Display",
+   "editable": false
+  },
+  {
+   "id": "screen_eyes",
+   "label": "On-screen eyes",
+   "file": "../common/screen_eyes.stl",
+   "color": "#E9F7FF",
+   "group": "Display"
+  }
+ ]
+}

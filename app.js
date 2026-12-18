@@ -175,6 +175,23 @@ function setColor(p, hex) {
   renderList(); renderFilaments(); updateEditor();
 }
 
+const EYE = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+const EYE_OFF = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.6 5.1A10.8 10.8 0 0 1 12 5c6.5 0 10 7 10 7a17.6 17.6 0 0 1-2.9 3.9M6.6 6.6C3.7 8.4 2 12 2 12s3.5 7 10 7a10 10 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/><path d="M2 2l20 20"/></svg>';
+function eyeButton(visible, label, onClick) {
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'eye';
+  b.innerHTML = visible ? EYE : EYE_OFF;
+  b.setAttribute('aria-pressed', !visible);
+  b.setAttribute('aria-label', (visible ? 'Hide ' : 'Show ') + label);
+  b.title = (visible ? 'Hide ' : 'Show ') + label;
+  b.addEventListener('click', onClick);
+  return b;
+}
+function setVisible(list, v) {
+  list.forEach(p => { p.mesh.visible = v; });
+  renderList();
+}
+
 function renderList() {
   const box = $('partlist');
   box.textContent = '';
@@ -182,8 +199,14 @@ function renderList() {
   parts.forEach(p => { if (!groups.has(p.group)) groups.set(p.group, []); groups.get(p.group).push(p); });
   groups.forEach((list, name) => {
     const d = document.createElement('div'); d.className = 'group';
-    const h = document.createElement('h3'); h.textContent = name; d.append(h);
+    const h = document.createElement('h3');
+    const hn = document.createElement('span'); hn.textContent = name;
+    const allVis = list.every(p => p.mesh.visible);
+    h.append(hn, eyeButton(allVis, 'all ' + name, () => setVisible(list, !allVis)));
+    d.append(h);
     list.forEach(p => {
+      const r = document.createElement('div');
+      r.className = 'partrow' + (p.mesh.visible ? '' : ' hidden-part');
       const b = document.createElement('button');
       b.className = 'part'; b.type = 'button';
       b.setAttribute('aria-pressed', p === selected);
@@ -192,7 +215,8 @@ function renderList() {
       const t = document.createElement('span'); t.textContent = p.label + (p.editable ? '' : ' (fixed)');
       b.append(sw, t);
       b.addEventListener('click', () => select(p === selected ? null : p));
-      d.append(b);
+      r.append(b, eyeButton(p.mesh.visible, p.label, () => setVisible([p], !p.mesh.visible)));
+      d.append(r);
     });
     box.append(d);
   });
@@ -274,7 +298,7 @@ function pick(ev) {
   const r = renderer.domElement.getBoundingClientRect();
   ptr.set((ev.clientX - r.left) / r.width * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
   ray.setFromCamera(ptr, camera);
-  const h = ray.intersectObjects(root.children, false)[0];
+  const h = ray.intersectObjects(root.children.filter(o => o.visible), false)[0];
   return h ? h.object.userData.part : null;
 }
 renderer.domElement.addEventListener('pointerdown', e => { down = {x: e.clientX, y: e.clientY}; });
